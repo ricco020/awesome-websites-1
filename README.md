@@ -639,3 +639,4 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [http://zoomquilt.org](http://zoomquilt.org/) : Visit this website anytime you're bored. It'll leave you amazed.
 * [http://www.zamzar.com](http://www.zamzar.com/) : Have you ever wanted to convert files without the need to download software ? It's free online file converter. :repeat:
 * [http://zoom.it](http://zoom.it/) : ZoomHub lets you share & view your high-resolution images seamlessly and blazingly fast, no matter whether you are on a desktop computer, tablet, or mobile phone.
+* [https://z-ax.com/crossstitch/tools/](https://z-ax.com/crossstitch/tools/) : Free cross stitch calculators in the browser: fabric size from stitch count and Aida count, floss skeins per colour, stitching time and project cost, plus an Aida count size chart. No signup. :free:
